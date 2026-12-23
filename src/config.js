@@ -1,5 +1,5 @@
 const BASE_URL = "https://api.themoviedb.org/3/";
-const API_KEY_PARAM = "?api_key=c1bbe390f8df188172fe949cb902b82c";
+const API_KEY_PARAM = `?api_key=${process.env.REACT_APP_TMDB_API_KEY}`;
 const BACKDROP_BASE_URL = "https://image.tmdb.org/t/p/original/";
 const SMALL_IMG_COVER_BASE_URL = "https://image.tmdb.org/t/p/w300/";
 
