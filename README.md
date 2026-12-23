@@ -43,5 +43,5 @@ The app runs on http://localhost:3000.
 
 ## Author
 
-**Houssem Eddine Jabeur**, Full-Stack JavaScript Developer (Node.js, Angular, TypeScript, MongoDB)
+**Houssem Jabeur**, Full-Stack JavaScript Developer (Node.js, Angular, TypeScript, MongoDB)
 [LinkedIn](https://www.linkedin.com/in/jabeur-houssem)
